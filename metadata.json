@@ -1,0 +1,6 @@
+{
+  "name": "CRM Floricultura",
+  "description": "CRM com painel Kanban para gerenciamento de pedidos e tarefas de floricultura com suporte sincronizado ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
